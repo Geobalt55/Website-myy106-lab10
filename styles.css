@@ -10,7 +10,7 @@ body {
 /* Header */
 header {
     background-color: #66000;
-    padding: 20px;
+    padding: 10px;
 }
 
 /* Personal information */
@@ -63,7 +63,7 @@ main {
 
 /* Sections */
 section {
-	background-color:
+	background-color: #292929;
 	padding: 20pt;
 	margin-bottom: 20em;
 	border-radius: 8px;
@@ -93,7 +93,7 @@ table, td, th {
 /* Footer */
 footer {
 	background-color: #292929;
-	color: #FF9582;
+	color: #660000;
 	text-align: center;
 	padding: 20pt;
 	margin-top: 20rem;
