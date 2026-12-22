@@ -1,16 +1,19 @@
 /* General styling */
 body {
     font-family: Arial, sans-serif;
-    background-color: #292929;
-    color: #FCFAFA;
-    margin: 10px;
-    padding: 10px;
+    background-color: #0F172A;
+    color: #F8FAFC;
+    margin: 0;
+    padding: 20px;
 }
 
 /* Header */
 header {
-    background-color: #66000;
-    padding: 10px;
+    background-color: #1E293B;
+    padding: 25px 35px;
+    border-radius: 15px;
+    max-width: 1200px;
+    margin: auto;
 }
 
 /* Personal information */
@@ -21,80 +24,103 @@ header {
 }
 
 #profile-photo {
-    width: 140px;
-    height: 140px;
+    width: 150px;
+    height: 150px;
     border-radius: 50%;
-    border: 3px solid #2c3e50;
+    border: 3px solid #38BDF8;
+    object-fit: cover;
 }
 
 #myAddress {
 	font-style: normal;
-	line-height: 1.5;
+	line-height: 1.6;
+	color: #CBD5E1; 
 }
 
 #myAddress h2 {
-	color: white;
-	margin-bottom: 20em;
+	color: #F8FAFC;
+	font-size: 30px;
+	margin-bottom: 10px;
 }
 
 /* Navigation */
 .main-navigation {
 	text-align: center;
-	font-size: 24pt;
-	padding: 20pt;
+	font-size: 18px;
+	padding: 20px 0;
 }
 
 .main-navigation a {
-	color: #5C0808;
-	text-decoration: overline;
-	margin: 24px;
-	font-weight: normal;
+	color: #F8FAFC;
+	text-decoration: none;
+	margin: 0 15px;
+	font-weight: bold;
+	transition: color 0.3s;
 }
 
 .main-navigation a:hover {
-	color: #1402FA;
+	color: #38BDF8;
 }
 
 /* Main content */
 main {
-	width: 40%;
-	margin: auto;
+	width: 85%;
+	max-width: 1100px;
+	margin: 30px auto;
 }
 
 /* Sections */
 section {
-	background-color: #292929;
-	padding: 20pt;
-	margin-bottom: 20em;
-	border-radius: 8px;
-	border-left: 4px solid #3498db;
+	background-color: #F1F5F9;
+	color: #1E293B;
+	padding: 25px;
+	margin-bottom: 20px;
+	border-radius: 10px;
+	border-left: 5px solid #38BDF8;
+}
+
+/* Personal information section */
+#personal-info {
+	background-color: transparent;
+	color: #F8FAFC;
+	borded: none;
+	padding: 0;
 }
 
 /* Section headings */
 .highlighted {
-	color: #FBFF00;
-	border-bottom: 2px solid #000000;
-	padding-bottom: 20in;
+	color: #1E293B;
+	border-bottom: 2px solid #38BDF8;
+	padding-bottom: 10px;
 }
 
 /* Lists */
 ul {
-	line-height: 10px;
+	line-height: 1.8;
 }
 
 /* Tables */
 table, td, th {
-    border: 1px solid #a0a0a0;
+    border: 1px solid #1E293B;
     border-collapse: collapse;
-    margin-left: 20px;
-    padding: 8px;
+    padding: 10px;
+}
+
+th {
+	background-color: #1E293B; 
+	color: #F8FAFC;
+}
+
+a {
+	color: #38BDF8;
 }
 
 /* Footer */
 footer {
-	background-color: #292929;
-	color: #660000;
+	background-color: #1E293B;
+	color: #CBD5E1;
 	text-align: center;
-	padding: 20pt;
-	margin-top: 20rem;
+	padding: 15pt;
+	margin-top: 30px;
+	border-radius: 10px;
 }
