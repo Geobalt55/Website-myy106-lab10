@@ -28,7 +28,7 @@ header {
 }
 
 #myAddress {
-	front-style: normal;
+	font-style: normal;
 	line-height: 1.5;
 }
 
@@ -40,7 +40,7 @@ header {
 /* Navigation */
 .main-navigation {
 	text-align: center;
-	front-size: 24pt;
+	font-size: 24pt;
 	padding: 20pt;
 }
 
@@ -48,7 +48,7 @@ header {
 	color: #5C0808;
 	text-decoration: overline;
 	margin: 24px;
-	front-weight: normal;
+	font-weight: normal;
 }
 
 .main-navigation a:hover {
@@ -57,7 +57,7 @@ header {
 
 /* Main content */
 main {
-	width: 30px;
+	width: 80%;
 	margin: auto;
 }
 
@@ -66,8 +66,8 @@ section {
 	background-color:
 	padding: 20pt;
 	margin-bottom: 20em;
-	border-radious: 8px;
-	border_left: 4px solid #3498db;
+	border-radius: 8px;
+	border-left: 4px solid #3498db;
 }
 
 /* Section headings */
