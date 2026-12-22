@@ -57,7 +57,7 @@ header {
 
 /* Main content */
 main {
-	width: 80%;
+	width: 40%;
 	margin: auto;
 }
 
@@ -79,20 +79,20 @@ section {
 
 /* Lists */
 ul {
-	line-height: 20px;
+	line-height: 10px;
 }
 
 /* Tables */
 table, td, th {
     border: 1px solid #a0a0a0;
     border-collapse: collapse;
-    margin-left: 40px;
+    margin-left: 20px;
     padding: 8px;
 }
 
 /* Footer */
 footer {
-	background-color: #3F085C;
+	background-color: #292929;
 	color: #FF9582;
 	text-align: center;
 	padding: 20pt;
