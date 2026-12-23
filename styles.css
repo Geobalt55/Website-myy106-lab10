@@ -140,7 +140,7 @@ main section:hover {
 	font-size: 26px;
 }
 
-/# Links #/
+/* Links */
 a {
 	color: #38BDF8;
 	text-decoration: none;
@@ -151,7 +151,7 @@ a:hover {
 	color: #7DD3FC;
 }
 
-/# LISTS #/
+/* LISTS */
 ul, ol {
 	line-height: 1.9;
 	padding-left: 25px;
@@ -200,4 +200,67 @@ footer {
 	border-radius: 15px;
 	border-top: 2px solid #38BDF8;
 	font-size: 14px;
+}
+/# Animations #/
+@keyframes fadeIn {
+	from {
+		opacity: 0;
+		transform: translateY(20px);
+	}
+
+	to {
+		opasity: 1;
+		transform: translateY(0);
+	}
+}
+
+main {
+	animations: fadeIn 0.8s ease-out;
+}
+
+/* RESPONSIVE DESIGN */
+body {
+	padding: 12px;
+}
+
+header {
+	padding: 20px;
+}
+
+.profile-container {
+	flex-direction: column;
+	text-align: center;
+	gap: 15px;
+}
+
+#profile-photo {
+	width: 120px;
+	height: 120px;
+}
+
+#myAddress h2 {
+	font-size: 25px;
+}
+
+.main-navigation a {
+	font-size: 14px;
+	padding: 8px 12px;
+}
+
+main {
+	width: 100%;
+	margin: 20px auto;
+}
+
+section {
+	padding: 20px;
+}
+
+/* Accesibility */
+
+@media (prefers-reduced-motion: reduce) {
+	*, *::before, *::after {
+		animation: none !important;
+		transition: none !important;
+	}
 }
