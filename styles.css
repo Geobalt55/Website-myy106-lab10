@@ -147,7 +147,15 @@ a {
 	transition: color 0.3s ease;
 }
 
+a:visited {
+	color: #A78BFA;
+}
+
 a:hover {
+	color: #94A3B8;
+}
+
+a:active {
 	color: #94A3B8;
 }
 
